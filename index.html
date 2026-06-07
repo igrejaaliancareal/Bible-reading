@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aliança Real - Plano de Leitura Anual</title>
+  <meta name="description" content="Acompanhe seu progresso no plano de leitura bíblica anual da Igreja Aliança Real em uma jornada interativa com a atmosfera do Worship moderno.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- ==========================================================================
+         SIDEBAR ESQUERDA - NAVEGAÇÃO
+         ========================================================================== -->
+    <aside class="sidebar">
+      <a href="#" class="logo-container" id="sidebar-logo">
+        <!-- Ícone dos Anéis Interligados da Aliança Real (Dourado Neon) -->
+        <svg class="logo-rings" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="35" cy="30" r="22" stroke="#d4af37" stroke-width="6" filter="drop-shadow(0 0 3px rgba(212,175,55,0.5))"/>
+          <circle cx="65" cy="30" r="22" stroke="#d4af37" stroke-width="6" filter="drop-shadow(0 0 3px rgba(212,175,55,0.5))"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">Aliança Real</span>
+          <span class="logo-subtitle">Leitura Anual</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li>
+            <a href="#" class="nav-link active" data-tab="learning" id="nav-learning">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              Leitura
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link" data-tab="badges" id="nav-badges">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+              Conquistas
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link" data-tab="profile" id="nav-profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              Perfil
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        2 Timóteo 3:16-17<br>
+        Igreja Aliança Real
+      </div>
+    </aside>
+
+    <!-- ==========================================================================
+         CONTEÚDO CENTRAL - MAPA DO CAMINHO & TELAS
+         ========================================================================== -->
+    <main class="main-content">
+      
+      <!-- Topbar Mobile de Status (Escondida no Desktop) -->
+      <div class="stats-header" id="mobile-stats-header" style="display: none; width: 100%; margin-bottom: 1.5rem; z-index: 10; justify-content: center;">
+        <div class="stat-item streak" title="Ofensiva de Leitura">
+          <svg class="stat-icon pulse" fill="currentColor" viewBox="0 0 24 24" style="width: 28px; height: 28px;"><path d="M17.66 11.2C17.43 10.9 17.15 10.64 16.89 10.38C16.22 9.7 15.46 9.12 14.93 8.3C13.9 6.7 14.15 4.54 15.18 3C13.12 3.19 11.08 4.3 9.94 6.09C8.35 8.58 8.67 12 10.74 14.07C10.85 14.18 11.04 14.28 11.04 14.43C11.04 14.73 10.45 14.93 10.23 14.93C7.62 14.93 5.48 12.78 5.48 10.17C5.48 13.9 7.74 18.06 11.17 19.38C14.73 20.76 19.06 19.37 20.39 15.65C20.89 14.25 20.81 12.57 17.66 11.2ZM14.92 17.27C13.88 17.27 13.04 16.43 13.04 15.39C13.04 14.35 13.88 13.51 14.92 13.51C15.96 13.51 16.8 14.35 16.8 15.39C16.8 16.43 15.96 17.27 14.92 17.27Z"/></svg>
+          <span class="streak-count-val">0</span> dias seguidos
+        </div>
+      </div>
+
+      <!-- TELA 1: CAMINHO DO APRENDIZADO -->
+      <section id="tab-learning" class="tab-content" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Cabeçalho / Painel do Mês -->
+        <header class="unit-header">
+          <div class="unit-selector-wrapper">
+            <div class="unit-title-group">
+              <span class="unit-number" id="current-unit-number">Unidade 1</span>
+              <select class="unit-select" id="month-selector">
+                <option value="janeiro" selected>Janeiro</option>
+                <option value="fevereiro">Fevereiro</option>
+                <option value="marco">Março</option>
+                <option value="abril">Abril</option>
+                <option value="maio">Maio</option>
+                <option value="junho">Junho</option>
+                <option value="julho">Julho</option>
+                <option value="agosto">Agosto</option>
+                <option value="setembro">Setembro</option>
+                <option value="outubro">Outubro</option>
+                <option value="novembro">Novembro</option>
+                <option value="dezembro">Dezembro</option>
+              </select>
+            </div>
+          </div>
+          <p class="unit-desc" id="unit-description">Carregando plano de leitura...</p>
+          
+          <div class="unit-progress-container">
+            <div class="progress-track">
+              <div class="progress-bar" id="unit-progress-bar"></div>
+            </div>
+            <span class="progress-percentage" id="unit-progress-text">0%</span>
+          </div>
+        </header>
+
+        <!-- Container do Caminho Sinuoso (Zig-Zag) -->
+        <div class="path-container" id="path-nodes-container">
+          <!-- Injetado dinamicamente pelo app.js -->
+        </div>
+
+      </section>
+
+      <!-- TELA 2: CONQUISTAS (BADGES) -->
+      <section id="tab-badges" class="tab-content" style="display: none; width: 100%; max-width: 600px;">
+        <h2 style="font-family: var(--font-royal); color: var(--color-gold); margin-bottom: 2rem; border-bottom: 1px solid var(--border-light); padding-bottom: 1rem;">Suas Conquistas</h2>
+        <div class="conquist-grid" id="conquests-container">
+          <!-- Injetado dinamicamente pelo app.js -->
+        </div>
+      </section>
+
+      <!-- TELA 3: PERFIL E AJUSTES -->
+      <section id="tab-profile" class="tab-content" style="display: none; width: 100%; max-width: 600px;">
+        <h2 style="font-family: var(--font-royal); color: var(--color-gold); margin-bottom: 2rem; border-bottom: 1px solid var(--border-light); padding-bottom: 1rem;">Seu Perfil</h2>
+        
+        <div class="mascot-card" style="margin-bottom: 2rem;">
+          <div class="player-avatar" style="width: 80px; height: 80px; font-size: 2.2rem; background: var(--bg-card-hover); border-color: var(--color-gold);">
+            U
+          </div>
+          <h3 style="font-size: 1.5rem; font-weight: 700; margin-top: 0.5rem;" id="profile-name">Você</h3>
+          <p style="color: #9ca3af; font-size: 0.9rem;" id="profile-tag">Membro da Igreja Aliança Real</p>
+          
+          <div style="display: flex; gap: 20px; width: 100%; margin-top: 1.5rem; justify-content: center;">
+            <div style="text-align: center; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 12px; flex: 1; border: 1px solid var(--border-light);">
+              <span style="font-size: 1.5rem; font-weight: 800; color: var(--color-streak);" id="profile-streak">0</span><br>
+              <span style="font-size: 0.75rem; color: #9ca3af; text-transform: uppercase;">Dias Seguidos</span>
+            </div>
+            <div style="text-align: center; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 12px; flex: 1; border: 1px solid var(--border-light);">
+              <span style="font-size: 1.5rem; font-weight: 800; color: var(--color-purple);" id="profile-read">0</span><br>
+              <span style="font-size: 0.75rem; color: #9ca3af; text-transform: uppercase;">Total de Dias Lidos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mascot-card" style="align-items: stretch; gap: 15px;">
+          <h4 style="font-family: var(--font-royal); color: var(--color-gold); font-size: 1.1rem; border-bottom: 1px solid var(--border-light); padding-bottom: 8px;">Configurações Rápidas</h4>
+          
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <label style="font-weight: 600; font-size: 0.9rem; color: #d1d5db;">Seu Nome:</label>
+            <input type="text" id="username-input" value="Guerreiro da Fé" style="background: rgba(0,0,0,0.4); border: 1px solid var(--border-light); border-radius: 8px; padding: 10px; color: #fff; font-family: var(--font-clean); font-size: 1rem; outline: none; transition: var(--transition-smooth);">
+          </div>
+          
+          <button class="btn-primary" id="btn-save-username" style="padding: 10px 20px; font-size: 0.95rem; margin-top: 15px;">Salvar Alterações</button>
+          
+          <button class="btn-primary" id="btn-reset-progress" style="background: linear-gradient(135deg, #b91c1c 0%, #ef4444 100%); color: #fff; box-shadow: none; font-size: 0.9rem; padding: 8px 16px; margin-top: 20px;">Reiniciar Todo o Progresso</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         BARRA LATERAL DIREITA - STATUS, MASCOTE & LEADERBOARD DESKTOP
+         ========================================================================== -->
+    <aside class="right-panel">
+      <!-- Status superior (Streak) -->
+      <div class="stats-header" id="desktop-stats-header" style="justify-content: center; padding: 1rem;">
+        <div class="stat-item streak" title="Ofensiva (Dias Seguidos de Leitura)" style="font-size: 1.3rem; gap: 12px;">
+          <!-- Chama de Ofensiva animada -->
+          <svg class="stat-icon pulse" viewBox="0 0 24 24" fill="currentColor" style="width: 32px; height: 32px;">
+            <path d="M17.66 11.2C17.43 10.9 17.15 10.64 16.89 10.38C16.22 9.7 15.46 9.12 14.93 8.3C13.9 6.7 14.15 4.54 15.18 3C13.12 3.19 11.08 4.3 9.94 6.09C8.35 8.58 8.67 12 10.74 14.07C10.85 14.18 11.04 14.28 11.04 14.43C11.04 14.73 10.45 14.93 10.23 14.93C7.62 14.93 5.48 12.78 5.48 10.17C5.48 13.9 7.74 18.06 11.17 19.38C14.73 20.76 19.06 19.37 20.39 15.65C20.89 14.25 20.81 12.57 17.66 11.2ZM14.92 17.27C13.88 17.27 13.04 16.43 13.04 15.39C13.04 14.35 13.88 13.51 14.92 13.51C15.96 13.51 16.8 14.35 16.8 15.39C16.8 16.43 15.96 17.27 14.92 17.27Z"/>
+          </svg>
+          <span class="streak-count-val">0</span> dias seguidos
+        </div>
+      </div>
+
+      <!-- Mascote Interativo "Aliancinha" -->
+      <div class="mascot-card">
+        <div class="mascot-bubble" id="mascot-message">
+          Olá! Pronto para a sua leitura diária? A palavra de Deus fortalece a nossa alma!
+        </div>
+        <!-- Mascote SVG: Dois Anéis de Casamento Interligados com Olhinhos e Coroa Real -->
+        <div class="mascot-svg-wrapper">
+          <svg width="100%" height="100%" viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Coroa Real Neon sobre o Mascote -->
+            <path d="M41 12L46 22L55 20L51 30H39L35 20L44 22L41 12Z" fill="#ffaa00" filter="drop-shadow(0 0 3px #ffaa00)"/>
+            
+            <!-- Anel 1 -->
+            <circle cx="38" cy="46" r="22" stroke="#d4af37" stroke-width="6" filter="drop-shadow(0 0 4px rgba(212,175,55,0.7))"/>
+            <!-- Anel 2 -->
+            <circle cx="62" cy="46" r="22" stroke="#d4af37" stroke-width="6" filter="drop-shadow(0 0 4px rgba(212,175,55,0.7))"/>
+            
+            <!-- Olhinhos Fofos no Anel Central -->
+            <circle cx="44" cy="44" r="3.5" fill="#ffffff"/>
+            <circle cx="44" cy="44" r="1.5" fill="#000000"/>
+            <circle cx="56" cy="44" r="3.5" fill="#ffffff"/>
+            <circle cx="56" cy="44" r="1.5" fill="#000000"/>
+            
+            <!-- Sorriso Feliz -->
+            <path d="M47 50C47 52 53 52 53 50" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 1: FOCUS MODE - LEITOR DA BÍBLIA & REFLEXÃO
+       ========================================================================== -->
+  <div class="modal-overlay" id="reader-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-title" id="reader-reading-title">Gênesis 1-3</span>
+          <span class="modal-subtitle" id="reader-day-subtitle">Unidade 1 - Dia 1</span>
+        </div>
+        <button class="btn-close" id="btn-close-reader">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      
+      <div class="modal-body">
+        <!-- Resumo inspirador / Devocional -->
+        <div class="devotional-card">
+          <div class="devotional-quote" id="reader-devotional-quote">
+            "No princípio, criou Deus os céus e a terra..."
+          </div>
+          <div class="devotional-author" id="reader-devotional-reference">Gênesis 1:1</div>
+        </div>
+
+        <div class="reader-text">
+          <h4 style="font-family: var(--font-royal); color: var(--color-gold); font-size: 1.15rem; margin-bottom: 10px;">Ideia Central do Capítulo</h4>
+          <p id="reader-core-summary">Nesta leitura, testemunhamos o sopro divino trazendo o universo à existência. Conhecemos a criação do homem e da mulher, o Jardim do Éden, a queda pela desobediência e a promessa restauradora da redenção futura.</p>
+          <p style="font-size: 0.95rem; color: #9ca3af; margin-top: 1.5rem;">Recomendamos a leitura direta em sua Bíblia física ou no seu aplicativo favorito para maior profundidade espiritual.</p>
+        </div>
+
+        <a href="https://www.bibliaonline.com.br/acf/gn/1" target="_blank" class="external-bible-link" id="btn-external-bible">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          Ler Passagem Completa na Bíblia Online
+        </a>
+      </div>
+
+      <div class="modal-footer" style="padding: 1.5rem;">
+        <button class="btn-primary" id="btn-mark-as-read" style="width: 100%;">Marcar Leitura como Concluída</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inclusão das Lógicas Dinâmicas -->
+  <script src="app.js"></script>
+</body>
+</html>
